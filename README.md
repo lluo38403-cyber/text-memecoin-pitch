@@ -1,3 +1,9 @@
+[![make.fun bounty](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/lluo38403-cyber/text-memecoin-pitch/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/lluo38403-cyber/text-memecoin-pitch/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+
+[View this bounty on make.fun](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
+
 # One-Line Memecoin Pitch
 
 Entry for the make.fun competition
